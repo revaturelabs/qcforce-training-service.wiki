@@ -1,1 +1,5 @@
-The Training Service is perfect! How dare you even consider the possibility that there could be anything wrong with it.
+Future Implementations of the Training Service should address the following issues:
+* There are no security measures to prevent anyone who knows the end-points from accessing the training service data.
+* There may be extraneous end-points that allow an outside user to manipulate the data in undesirable ways.
+* The current end-points were intentionally made to allow an end user more functionality than they will ultimately need. This was to allow the front-end and survey service a range of options for how to receive data.
+* The Training Service does not receive any unique identifiers for employees, and depends on the salesforce ID as a unique identifier for associates. This should be discussed with the QC team that works with Caliber, as unique identifiers are important when determining whether to store information for employees and associates as a new row or as an update for an existing row.
