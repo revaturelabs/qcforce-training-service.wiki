@@ -1,1 +1,1 @@
-problems
+The Training Service is perfect! How dare you even consider the possibility that there could be anything wrong with it.
